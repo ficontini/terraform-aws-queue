@@ -4,7 +4,7 @@ variable "name" {
 }
 variable "retention_days" {
   type        = number
-  default     = 4
+  default     = 5
   description = "Message retention period in days (1-14)"
 }
 variable "dlq_arn" {
